@@ -1,0 +1,10 @@
+{
+  "devices": [
+    { "id": "HT-160-01", "name": "1号注塑机", "model": "HT-160", "workshop": "注塑一车间", "line": "1号线", "owner": "张伟", "status": "运行" },
+    { "id": "HT-160-02", "name": "2号注塑机", "model": "HT-160", "workshop": "注塑一车间", "line": "1号线", "owner": "张伟", "status": "运行" },
+    { "id": "HT-250-03", "name": "3号注塑机", "model": "HT-250", "workshop": "注塑一车间", "line": "3号线", "owner": "李强", "status": "停机维修" },
+    { "id": "HT-250-04", "name": "4号注塑机", "model": "HT-250", "workshop": "注塑一车间", "line": "3号线", "owner": "李强", "status": "运行" },
+    { "id": "HT-160-05", "name": "5号注塑机", "model": "HT-160", "workshop": "注塑二车间", "line": "2号线", "owner": "王芳", "status": "运行" },
+    { "id": "HT-160-06", "name": "6号注塑机", "model": "HT-160", "workshop": "注塑二车间", "line": "2号线", "owner": "王芳", "status": "待保养" }
+  ]
+}
